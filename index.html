@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <script src="https://unpkg.com/globe.gl"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3"></script>
+
+<div class="app">
+  <header>
+    <div class="logo">WORLD<span>OS</span></div>
+    <div class="status"><span></span> SISTEMA ACTIVO</div>
+  </header>
+
+  <main>
+    <section class="intro">
+      <div class="tag">EXPLORADOR GLOBAL 3D</div>
+      <h1>EL MUNDO<br><span>EN TUS MANOS.</span></h1>
+      <p>Explora nuestro planeta y descubre información de cada país.</p>
+
+      <div class="search">
+        <input id="busqueda" placeholder="Busca un país...">
+        <button id="buscar">BUSCAR</button>
+      </div>
+
+      <div id="resultado" class="resultado">
+        <div class="empty">Selecciona un país en el globo o búscalo.</div>
+      </div>
+    </section>
+
+    <section class="globe-section">
+      <div class="globe-label">PLANETA TIERRA <span>● EN VIVO</span></div>
+      <div id="globo"></div>
+      <div class="globe-bottom">WORLD OS // GLOBAL EXPLORATION</div>
+    </section>
+  </main>
+
+  <footer>
+    <span>WORLD OS © 2026</span>
+    <span>EXPLORA · DESCUBRE · CONECTA</span>
+  </footer>
+</div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>

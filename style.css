@@ -1,0 +1,234 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #030712;
+  color: white;
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+}
+
+.app {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 75% 45%, #073b7730, transparent 45%),
+    #030712;
+}
+
+header {
+  height: 75px;
+  padding: 0 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #17304b;
+}
+
+.logo {
+  font-family: 'Orbitron';
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.logo span {
+  color: #00bfff;
+}
+
+.status {
+  font-size: 10px;
+  color: #8ca9c8;
+  letter-spacing: 2px;
+}
+
+.status span {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  background: #00e5ff;
+  border-radius: 50%;
+  margin-right: 8px;
+  box-shadow: 0 0 12px #00e5ff;
+}
+
+main {
+  min-height: 680px;
+  display: grid;
+  grid-template-columns: 37% 63%;
+  align-items: center;
+  padding: 30px 5%;
+}
+
+.intro {
+  z-index: 2;
+  max-width: 450px;
+}
+
+.tag {
+  color: #00c8ff;
+  font-family: 'Orbitron';
+  font-size: 10px;
+  letter-spacing: 3px;
+  margin-bottom: 25px;
+}
+
+h1 {
+  font-family: 'Orbitron';
+  font-size: clamp(30px, 4vw, 55px);
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+h1 span {
+  color: #00bfff;
+  text-shadow: 0 0 25px #008cff55;
+}
+
+.intro p {
+  color: #8ca3bf;
+  line-height: 1.8;
+  font-size: 14px;
+  max-width: 350px;
+  margin-bottom: 30px;
+}
+
+.search {
+  display: flex;
+  width: 100%;
+  max-width: 390px;
+  background: #091629;
+  border: 1px solid #17436a;
+  padding: 6px;
+  border-radius: 8px;
+}
+
+.search input {
+  min-width: 0;
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  padding: 12px;
+  font-size: 13px;
+}
+
+.search button {
+  background: #008cff;
+  color: white;
+  border: none;
+  padding: 0 18px;
+  border-radius: 5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.search button:hover {
+  background: #00c8ff;
+}
+
+.resultado {
+  margin-top: 20px;
+  max-width: 390px;
+}
+
+.empty {
+  color: #526b88;
+  font-size: 12px;
+  padding: 15px;
+  border-left: 2px solid #008cff;
+}
+
+.country-card {
+  background: #091629cc;
+  border: 1px solid #17436a;
+  padding: 20px;
+  border-radius: 9px;
+}
+
+.country-card h2 {
+  font-family: 'Orbitron';
+  font-size: 20px;
+  margin-bottom: 15px;
+  color: #00c8ff;
+}
+
+.country-card p {
+  margin: 8px 0;
+  font-size: 12px;
+  color: #b6c9df;
+}
+
+.globe-section {
+  position: relative;
+  min-width: 0;
+}
+
+.globe-label {
+  font-family: 'Orbitron';
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #8baaca;
+  text-align: center;
+}
+
+.globe-label span {
+  color: #00e5ff;
+  margin-left: 15px;
+}
+
+#globo {
+  width: 100%;
+  height: 570px;
+  cursor: grab;
+}
+
+#globo:active {
+  cursor: grabbing;
+}
+
+.globe-bottom {
+  text-align: center;
+  color: #42617e;
+  font-size: 9px;
+  letter-spacing: 3px;
+}
+
+footer {
+  border-top: 1px solid #17304b;
+  padding: 22px 6%;
+  display: flex;
+  justify-content: space-between;
+  color: #54718e;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+@media(max-width: 800px) {
+  main {
+    grid-template-columns: 1fr;
+    padding: 35px 6%;
+  }
+
+  .intro {
+    max-width: 100%;
+  }
+
+  #globo {
+    height: 430px;
+  }
+
+  .globe-section {
+    margin-top: 30px;
+  }
+
+  footer {
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+}
